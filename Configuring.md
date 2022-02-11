@@ -1,5 +1,3 @@
-# Configuring
-
 To get your Xor configured, you need to have the following:
 
 - [App credentials](#app-credentials)
