@@ -1,7 +1,7 @@
 Currently, there are 2 ways to get your Xor running:
 
-1. [Deploy to Heroku](#deploy-to-heroku)
-2. [Run on your server](#run-on-your-server)
+1. [Deploy to Heroku](#heroku)
+2. [Run on your server](#on-your-server)
 
 Please [get your credentials](./Configuring) before reading the below
 instructions.
@@ -29,3 +29,5 @@ npx @xorgram/xor
 ```
 
 ## What’s next?
+
+See [Get started](./Get-started).
