@@ -33,7 +33,7 @@ To make this clearer, we can see how the built-in `shell` command takes use of t
 
 In the command
 
-```bash
+```text
 \sh grep a
 b
 c
@@ -47,7 +47,7 @@ Which will result in `grep` finding the `a` character in your command input.
 
 Also, the command
 
-```bash
+```text
 >sh grep a
 ```
 
