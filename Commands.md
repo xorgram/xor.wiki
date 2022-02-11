@@ -11,8 +11,14 @@ The `<prefix>` should be either `\` or `>`.
 >
 > Also, the current two prefixes have their special meanings which will be clarified below.
 
-Here's an example of a simple command call:
+Here’s an example of a simple command call:
 
 ```text
 \ping
+```
+
+Or one with arguments:
+
+```text
+>sh curl ifconfig.me
 ```
