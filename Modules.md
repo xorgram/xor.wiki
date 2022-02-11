@@ -44,7 +44,7 @@ A Xor module is [a set of message handlers and a unique name](https://github.com
 Here’s a simple example:
 
 ```ts
-import { Module, CommandHandler } from '@xorgram/xor';
+import { Module, CommandHandler } from '@xorgram/xor'
 
 export default <Module> {
   name: 'hello',
