@@ -9,7 +9,7 @@ The `<prefix>` should be either `\` or `>`.
 
 > Note that you cannot use custom prefixes as for now.
 >
-> Also, the two prefixes, `\` and `>` have their special meanings which will be clarified below.
+> Also, the current two prefixes have their special meanings which will be clarified below.
 
 Here's an example of a simple command call:
 
