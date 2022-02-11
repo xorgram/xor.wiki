@@ -1,4 +1,4 @@
-Upgrading Xor is as simple as stopping the process, and starting it again.
+Upgrading Xor to the latest version is as simple as stopping the process, and starting it again.
 
 ## Heroku
 
