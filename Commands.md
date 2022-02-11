@@ -20,5 +20,5 @@ Here’s an example of a simple command call:
 Or one with arguments:
 
 ```text
->sh curl ifconfig.me
+\sh curl ifconfig.me
 ```
