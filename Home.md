@@ -1,1 +1,1 @@
-Welcome to the xor wiki!
+Welcome to the Xor wiki!
