@@ -6,7 +6,9 @@ Currently, there are 2 ways to get your Xor running:
 Please [get your credentials](./Configuring) before reading the below
 instructions.
 
-## Deploy to Heroku
+## Methods
+
+### I. Heroku
 
 [![Deploy to Heroku](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy/?template=https://github.com/xorgram/heroku)
 
@@ -15,7 +17,7 @@ instructions.
 3. Put in your credentials.
 4. Click the "Deploy" button.
 
-## Run on Your Server
+### II. On Your Server
 
 1. Make sure that you have a new version of Node.js installed.
 2. Create a `.env` file.
@@ -25,3 +27,5 @@ instructions.
 ```bash
 npx @xorgram/xor
 ```
+
+## What’s next?
