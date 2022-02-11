@@ -1,18 +1,18 @@
 ## See if Xor is running
 
-```bash
+```text
 \ping
 ```
 
 ## List installed modules
 
-```bash
+```text
 \modules
 ```
 
 ## Get help for a module
 
-```bash
+```text
 \help <module_name>
 ```
 
