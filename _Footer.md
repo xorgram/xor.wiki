@@ -1,1 +1,1 @@
-© 2022 Xor and its contributors. Licensed under [Creative Commons](https://creativecommons.org/licenses/by/3.0).
+© 2022 Xor authors and contributors. Licensed under [Creative Commons](https://creativecommons.org/licenses/by/3.0).
