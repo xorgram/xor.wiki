@@ -3,7 +3,7 @@ Currently, there are 2 ways to get your Xor running:
 1. [Deploy to Heroku](#deploy-to-heroku)
 2. [Run on your server](#run-on-your-server)
 
-Please [get your credentials](./CONFIGURING.md) before reading the below
+Please [get your credentials](./Configuring) before reading the below
 instructions.
 
 ## Deploy to Heroku
