@@ -14,7 +14,7 @@ instructions.
 
 1. Click the button above.
 2. Login if you haven’t already.
-3. Put in your credentials.
+3. Put in your [credentials](./Configuring).
 4. Click the “Deploy” button.
 
 ### On Your Server
