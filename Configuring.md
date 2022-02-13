@@ -3,13 +3,17 @@ To get your Xor configured, you need to have the following:
 - [App credentials](#app-credentials)
 - [Account string session](#account-session-string)
 
-## App credentials (`APP_ID` & `APP_HASH`)
+## App credentials
+
+- Variables : `APP_ID`, `APP_HASH`
 
 1. Login to [my.telegram.org/apps](https://my.telegram.org/apps).
 2. Create your app.
 3. Save your app’s ID and hash.
 
-## Account string session (`STRING_SESSION`)
+## Account string session
+
+- Variable : `STRING_SESSION`
 
 Here are some ways to get a string session for your account:
 
