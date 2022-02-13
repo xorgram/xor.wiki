@@ -21,7 +21,7 @@ instructions.
 
 1. Make sure that you have a new version of Node.js installed.
 2. Create a `.env` file.
-3. Put your [credentials](./Configuring) inside it.
+3. Put your credentials inside it.
 4. Run the following:
 
 ```bash
