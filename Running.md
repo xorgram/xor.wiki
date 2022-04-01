@@ -27,16 +27,16 @@ instructions.
 
 4. Run the following:
 
-```ps
-iwr https://raw.githubusercontent.com/xorgram/xor/main/scripts/start.ps1 -useb | iex
+```bash
+wget -qO- https://raw.githubusercontent.com/xorgram/xor/main/scripts/start.ps1 | sh
 ```
 
 #### Windows
 
 4. Run the following:
 
-```bash
-wget -qO- https://raw.githubusercontent.com/xorgram/xor/main/scripts/start.ps1 | sh
+```ps
+iwr https://raw.githubusercontent.com/xorgram/xor/main/scripts/start.ps1 -useb | iex
 ```
 
 ## What’s next?
