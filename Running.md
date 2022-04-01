@@ -35,7 +35,7 @@ wget -qO- https://raw.githubusercontent.com/xorgram/xor/main/scripts/start.sh | 
 
 4. Run the following:
 
-```ps
+```powershell
 iwr https://raw.githubusercontent.com/xorgram/xor/main/scripts/start.ps1 -useb | iex
 ```
 
