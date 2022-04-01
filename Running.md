@@ -19,13 +19,24 @@ instructions.
 
 ### On Your Server
 
-1. Make sure that you have a new version of Node.js installed.
+1. Make sure that you have Node.js installed.
 2. Create a `.env` file.
 3. Put your credentials inside it.
+
+#### Linux
+
 4. Run the following:
 
 ```bash
-npx @xorgram/xor
+wget -qO- https://raw.githubusercontent.com/xorgram/xor/main/scripts/start.ps1 | sh
+```
+
+#### Windows
+
+4. Run the following:
+
+```ps
+iwr https://raw.githubusercontent.com/xorgram/xor/main/scripts/start.ps1 -useb | iex
 ```
 
 ## What’s next?
