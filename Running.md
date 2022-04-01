@@ -28,7 +28,7 @@ instructions.
 4. Run the following:
 
 ```bash
-wget -qO- https://raw.githubusercontent.com/xorgram/xor/main/scripts/start.ps1 | sh
+wget -qO- https://raw.githubusercontent.com/xorgram/xor/main/scripts/start.sh | sh
 ```
 
 #### Windows
