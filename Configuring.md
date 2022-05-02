@@ -2,6 +2,7 @@ To get your Xor configured, you need to have the following:
 
 - [App credentials](#app-credentials)
 - [Account string session](#account-session-string)
+- [Database credentials (optional)](#database-credentials)
 
 ## App credentials
 
@@ -16,3 +17,17 @@ Here are some ways to get a string session for your account:
 1. [repl.it](https://replit.com/@roj1512/TelethonStringSession)
 2. [ssg.roj.im](https://ssg.roj.im)
 3. [`npx tgsession`](https://github.com/Gowtham2003/tgsession)
+
+## Database credentials
+
+Xor requires a Postgres database. One can obtain a free Postgres database from 
+- [supabase.io](https://supabase.io)
+- [elephantsql.com](https://elephantsql.com)
+
+
+_A detailed tutorial is to be added soon_
+<!-- - [bit.io](https://bit.io) -->
+
+NOTES: 
+- It is recommended to choose the database location/region near your server region.
+- Heroku users don't need this step.
