@@ -50,7 +50,7 @@ export default <Module> {
   name: 'hello',
   handlers: new CommandHandler(
     'hello',
-    async (_client, event) => {
+    async ({ event }) => {
       await event.message.reply({ message: 'Hello you!' })
     }
   )
