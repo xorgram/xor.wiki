@@ -8,4 +8,4 @@ If you’re running on Heroku, just go to your app’s dashboard > More > Restar
 
 ## On your server
 
-If you’re running on your server, just restart the Xor process.
+If you’re running on your server or personal computer, just rerun the start command.
