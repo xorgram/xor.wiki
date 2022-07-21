@@ -39,12 +39,12 @@ Reply the module file with the following command:
 
 ## Writing modules
 
-A Xor module is [a set of message handlers and a unique name](https://github.com/xorgram/xor/blob/main/src/module.ts#L3). Any developer can write them easily.
+A Xor module is a TypeScript file that exports [a set of message handlers and a unique name](https://github.com/xorgram/xor/blob/main/module.ts#L31). Any developer can write them easily.
 
 Here’s a simple example:
 
 ```ts
-import { Module, CommandHandler } from '@xorgram/xor'
+import { type Module, CommandHandler } from '$xor'
 
 export default <Module> {
   name: 'hello',
@@ -56,7 +56,5 @@ export default <Module> {
   )
 }
 ```
-
-> Note that the above example is in TypeScript, it should get built to CJS before it can be used.
 
 For more information on handlers and types, please refer to the source code for now.
