@@ -12,11 +12,12 @@ To get your Xor configured, you need to have the following:
 
 ## Account string session
 
-Here are some ways to get a string session for your account:
+Here are several ways to get a string session for your account:
 
-1. [repl.it](https://replit.com/@roj1512/TelethonStringSession)
-2. [ssg.roj.im](https://ssg.roj.im)
-3. [`npx tgsession`](https://github.com/Gowtham2003/tgsession)
+1. [xorgram/session](https://github.com/xorgram/session)
+2. [repl.it](https://replit.com/@roj1512/TelethonStringSession)
+3. [ssg.roj.im](https://ssg.roj.im)
+4. [`npx tgsession`](https://github.com/Gowtham2003/tgsession)
 
 ## Database credentials
 
