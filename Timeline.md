@@ -20,8 +20,8 @@
 
 - Xor’s development got inactive.
 
-# Jul 15
+## Jul 15
 
 - Xor’s team expanded: [@dcdunkan](https://github.com/dcdunkan) joined.
 - Xor development’s revival.
-- Xor’s rewrite for Deno.
+- Xor’s rewrite for Deno with the help of the new team member.
