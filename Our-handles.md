@@ -1,6 +1,6 @@
 [@xorgram] - News channel
 
-[@xormod] - Official external modules
+[@xormd] - Updates on the [Xor Modules Directory](https://github.com/xorgram/md)
 
 [@xorchat] - Community chat
 
@@ -8,6 +8,6 @@
 
 
 [@xorgram]: https://t.me/xorgram
-[@xormod]: https://t.me/xormod
+[@xormd]: https://t.me/xormd
 [@xorchat]: https://t.me/xorchat
 [@xorspam]: https://t.me/xorspam
