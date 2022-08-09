@@ -5,7 +5,7 @@ Xor commands are called this way:
 [input]
 ```
 
-The `<prefix>` should be either `\` or `>`.
+The `<prefix>` should be one of `\`, `>`, or those you configured.
 
 > Note that you cannot use custom prefixes as for now.
 >
