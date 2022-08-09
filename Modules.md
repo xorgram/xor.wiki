@@ -50,7 +50,7 @@ Here’s an simple example:
 ```ts
 import { CommandHandler, type Module } from "$xor";
 
-export default <Module> {
+const hello: Module = {
   name: "hello",
   handlers: new CommandHandler(
     "hello",
@@ -59,6 +59,8 @@ export default <Module> {
     },
   ),
 };
+
+export default hello;
 ```
 
 For more information on handlers and types, please refer to the source code for
