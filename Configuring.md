@@ -21,9 +21,7 @@ Here are several ways to get a string session for your account:
 
 ## Database Credentials
 
-If you run Xor from a place like where the storage is not permanent, we recommend using a database.
-
-Xor currently supports MongoDB, PostgreSQL and Redis.
+If you run Xor from a place like where the storage is not permanent, we recommend using a database. Xor currently supports MongoDB, PostgreSQL and Redis.
 
 You can get a free cloud database from various providers. Here are some:
 
