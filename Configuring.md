@@ -10,7 +10,7 @@ To get your Xor configured, you need to have the following:
 2. Create your app.
 3. Save your app’s ID and hash.
 
-Your app credentials should be put into the variables `APP_ID` and `APP_HASH`.
+Your app credentials should be put into the variables `APP_ID` and `APP_HASH` respectively.
 
 ## Account String Session
 
