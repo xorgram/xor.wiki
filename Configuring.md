@@ -4,13 +4,13 @@ To get your Xor configured, you need to have the following:
 - [Account string session](#account-session-string)
 - [Database credentials (optional)](#database-credentials)
 
-## App credentials
+## App Credentials
 
 1. Login to [my.telegram.org/apps](https://my.telegram.org/apps).
 2. Create your app.
 3. Save your app’s ID and hash.
 
-## Account string session
+## Account String Session
 
 Here are several ways to get a string session for your account:
 
@@ -19,17 +19,15 @@ Here are several ways to get a string session for your account:
 3. [ssg.roj.im](https://ssg.roj.im)
 4. [`npx tgsession`](https://github.com/Gowtham2003/tgsession)
 
-## Database credentials
+## Database Credentials
 
-Xor requires a Postgres database. One can obtain a free Postgres database from -
-- [supabase.io](https://supabase.io)
-- [elephantsql.com](https://elephantsql.com)
+If you run Xor from a place like where the storage is not permanent, we recommend using a database.
 
+Xor currently supports MongoDB, PostgreSQL and Redis.
 
-_A detailed tutorial is to be added soon_
-<!-- - [bit.io](https://bit.io) -->
+You can get a free cloud database from various providers. Here are some:
 
-NOTES: 
-- Filling database value isn't a must. Xor by default doesn't use the database in its core plugins. One might need a database for external plugins. 
-- It is recommended to choose the database location/region near your server region.
-- Heroku users don't need this step.
+- [MongoDB Atlas](https://atlas.mongodb.com)
+- [ElephantSQL](https://elephantsql.com)
+- [Redis Cloud](https://redis.com/redis-enterprise-cloud/overview/)
+- [Supabase](https://supabase.io)
