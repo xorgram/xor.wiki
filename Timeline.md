@@ -2,7 +2,9 @@
 
 ## Jan 1
 
-- Xor [was started](https://github.com/xorgram/xor/commit/3ddfdf2c4d51b1b5e6497b6c7eb6c49de03ab93b) by [@roj1512](https://github.com/roj1512).
+- Xor
+  [was started](https://github.com/xorgram/xor/commit/3ddfdf2c4d51b1b5e6497b6c7eb6c49de03ab93b)
+  by [@roj1512](https://github.com/roj1512).
 
 ## Jan 27
 

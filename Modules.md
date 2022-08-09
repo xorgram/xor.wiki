@@ -8,10 +8,12 @@ Reply the module file with the following command:
 
 > **⚠️ Disclaimer**
 >
-> Modules you install can have full control of your account.
-> Please be sure that you are installing modules from a trusted source, like [@xormod](https://t.me/xormod).
+> Modules you install can have full control of your account. Please be sure that
+> you are installing modules from a trusted source, like the
+> [Xor Modules Directory](https://github.com/xorgram/md).
 >
-> In case if something wrong happens, the Xor authors will not be responsible for your carelessness.
+> In case if something wrong happens, the Xor authors will not be responsible
+> for your carelessness.
 
 ## List all modules
 
@@ -39,22 +41,25 @@ Reply the module file with the following command:
 
 ## Writing modules
 
-A Xor module is a TypeScript file that exports [a set of message handlers and a unique name](https://github.com/xorgram/xor/blob/main/module.ts#L31). Any developer can write them easily.
+A Xor module is a TypeScript file that exports
+[a set of message handlers and a unique name](https://github.com/xorgram/xor/blob/main/module.ts#L31).
+Any developer can write them easily.
 
-Here’s a simple example:
+Here’s an simple example:
 
 ```ts
-import { type Module, CommandHandler } from '$xor'
+import { CommandHandler, type Module } from "$xor";
 
 export default <Module> {
-  name: 'hello',
+  name: "hello",
   handlers: new CommandHandler(
-    'hello',
+    "hello",
     async ({ event }) => {
-      await event.message.reply({ message: 'Hello you!' })
-    }
-  )
-}
+      await event.message.reply({ message: "Hello you!" });
+    },
+  ),
+};
 ```
 
-For more information on handlers and types, please refer to the source code for now.
+For more information on handlers and types, please refer to the source code for
+now.
