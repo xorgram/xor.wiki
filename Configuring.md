@@ -10,6 +10,8 @@ To get your Xor configured, you need to have the following:
 2. Create your app.
 3. Save your app’s ID and hash.
 
+Your app credentials should be put into the variables `APP_ID` and `APP_HASH`.
+
 ## Account String Session
 
 Here are several ways to get a string session for your account:
@@ -19,9 +21,13 @@ Here are several ways to get a string session for your account:
 3. [ssg.roj.im](https://ssg.roj.im)
 4. [`npx tgsession`](https://github.com/Gowtham2003/tgsession)
 
+The generated string session should be put into the variable `STRING_SESSION`.
+
 ## Database Credentials
 
-If you run Xor from a place like where the storage is not permanent, we recommend using a database. Xor currently supports MongoDB, PostgreSQL and Redis.
+> Note: You don't need to care about this if you are running Xor from Heroku.
+
+If you run Xor from a place where the storage is not permanent, we recommend using a database. Xor currently supports MongoDB, PostgreSQL and Redis.
 
 You can get a free cloud database from various providers. Here are some:
 
@@ -29,3 +35,5 @@ You can get a free cloud database from various providers. Here are some:
 - [ElephantSQL](https://elephantsql.com)
 - [Redis Cloud](https://redis.com/redis-enterprise-cloud/overview/)
 - [Supabase](https://supabase.io)
+
+After you have your database connection URI, put it into the variable `PLS_CONNECTION_URI`.
